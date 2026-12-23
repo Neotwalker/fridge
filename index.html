@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="./css/jquery.arcticmodal-0.3.css">
     <link rel="stylesheet" href="./css/animate.min.css">
     <link rel="stylesheet" href="./css/style.css">
-    <title>Document</title>
+    <title>Ремонт холодильников на дому — демонстрация лендинга</title>
   </head>
   <noindex>
     
@@ -94,7 +94,7 @@
                 <div class="btn btn_test btn_consultModal_MA">Консультация мастера</div>
               </div>
               <div class="slide-image">
-                <img src="./images/main_man.png">
+                <img src="./images/main_man.png" alt="">
               </div>
             </div>
           </div>
@@ -830,8 +830,7 @@
                               <img src="./images/mouse.svg" alt="mouse">
                             </div>
                             <div class="support-type">
-                              <a class="link support-type__text js-popup" href="#" data-container="#popup"
-                                data-content="/include/popup.php?ref=www.mr-master.ru%2Fservice%2Frefrigerator%2F">Заявка
+                              <a class="link support-type__text btn_consultModal_MA" href="#consultModal">Заявка
                                 онлайн</a>
                               <div class="supports-type__time">круглосуточно</div>
                             </div>
@@ -862,7 +861,7 @@
                           </div>
                           <div class="supports-info support-text">На номер
                             <a href="tel:+73433856015">+7 (343) 385-60-15</a>.
-                            Например: <b>«стиральная машина, Анна, 9:00-21:00»</b>
+                            Например: <b>«холодильник, Анна, 9:00-21:00»</b>
                           </div>
                         </div>
                       </div>
@@ -873,14 +872,12 @@
                               <img src="./images/sms.svg" alt="sms">
                             </div>
                             <div class="support-type">
-                              <div class="support-type__text">По Whatsapp </div>
+                              <div class="support-type__text">По WhatsApp </div>
                               <div class="support-type__time">круглосуточно</div>
                             </div>
                           </div>
                           <div class="supports-info support-text">
-                            <a href="whatsapp://send?phone=+79157384071">
-                              <img class="alignleft wp-image-1913" src="http://master-po-holodu.ru/wp-content/uploads/2020/12/whatsup-1.png" alt="" width="200" height="90">
-                            </a>
+                            <a class="messenger-link" href="whatsapp://send?phone=+79157384071">Написать в WhatsApp</a>
                           </div>
                         </div>
                       </div>
@@ -896,9 +893,7 @@
                             </div>
                           </div>
                           <div class="supports-info support-text">
-                            <a href="viber://chat?number=%2B79201860903">
-                              <img class="alignleft wp-image-1912" src="http://master-po-holodu.ru/wp-content/uploads/2020/12/viber.png" alt="" width="200" height="90">
-                            </a>
+                            <a class="messenger-link" href="viber://chat?number=%2B79201860903">Написать в Viber</a>
                           </div>
                         </div>
                       </div>
@@ -1111,7 +1106,7 @@
               Copyright © 2022 ваш-сайт.ru<br>
               Ремонт холодильников в Балашихе с выездом на дом. Частный мастер
             </p>
-            <p class="powered">Разработано <a href="https://telegram.im/@Neotwalker_WebDev" target="_blank"class="link">@NeotwalkerWebDev</a></p>
+            <p class="powered">Разработано <a href="https://limitlesscreators.ru/" target="_blank" rel="noopener" class="link">Abzalov Lab</a></p>
           </div>
         </div>
       </footer>
@@ -1119,11 +1114,11 @@
       <div style="display: none;" class="modals">
         <div class="box-modal thanks" id="thanks">
           <div class="modal_header">
-            <p class="title">Ваша заявка отправлена!</p>
+            <p class="title">Демонстрация формы</p>
             <div class="box-modal_close btn-close"></div>
           </div>
           <div class="modal_body">
-            <p>Мы свяжемся с вами в ближайшее время</p>
+            <p>Данные не отправлены.</p>
           </div>
         </div>
         <div class="box-modal consultModal" id="consultModal">
@@ -1132,7 +1127,7 @@
             <div class="box-modal_close btn-close btn-close_consult"></div>
           </div>
           <div class="modal_body">
-            <form>
+            <form method="dialog">
               <input name="page" style="display: none;" type="text" value="Холодильники">
               <div>
                 <textarea name="text" placeholder="Опишите, что случилось с вашим холодильником"></textarea>
@@ -1180,9 +1175,7 @@
               <div>
                 <button type="submit" class="btn btn_test">Заказать консультацию</button>
               </div>
-              <p class="politics" style="text-align: center; font-size: 12px; margin-top: 10px;">Нажимая на кнопку, вы
-                подтверждаете согласие с нашей <a href="../politics.pdf">политикой о конфиденциальности, и обработки
-                  персональных данных</a></p>
+              <p class="politics" style="text-align: center; font-size: 12px; margin-top: 10px;">Демоверсия. Не вводите личные данные. Заявки не отправляются.</p>
             </form>
             <h5 class="attention_text">Или позвоните нам
               <a class="callibri_phone" href="tel:+73433856015">+7 (343) 385-60-15</a>
@@ -1195,7 +1188,7 @@
             <div class="box-modal_close btn-close"></div>
           </div>
           <div class="modal_body">
-            <form>
+            <form method="dialog">
               <input name="page" style="display: none;" type="text" value="Холодильники">
               <div>
                 <textarea name="text" placeholder="Опишите, что случилось с вашим холодильником"></textarea>
@@ -1243,9 +1236,7 @@
               <div>
                 <button type="submit" class="btn btn_test">Заказать консультацию</button>
               </div>
-              <p class="politics" style="text-align: center; font-size: 12px; margin-top: 10px;">Нажимая на кнопку, вы
-                подтверждаете согласие с нашей <a href="../politics.pdf">политикой о конфиденциальности, и обработки
-                  персональных данных</a></p>
+              <p class="politics" style="text-align: center; font-size: 12px; margin-top: 10px;">Демоверсия. Не вводите личные данные. Заявки не отправляются.</p>
             </form>
             <h5 class="attention_text">Или позвоните нам 
               <a class="callibri_phone" href="tel:+73433856015">+7 (343) 385-60-15</a>

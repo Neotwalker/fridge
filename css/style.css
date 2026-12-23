@@ -1329,6 +1329,17 @@ a.btn_test:after {
 .footer .info .powered a{
   color: #868a8d;
 }
+.supports-info .messenger-link {
+  display: inline-block;
+  padding: 14px 18px;
+  border-radius: 6px;
+  background: #006cb5;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.supports-info .messenger-link:hover, .supports-info .messenger-link:focus { background: #00538c; }
+
 @media screen and (max-width: 1921px) {
   .main, .header .row, .content, .center{
     max-width: 1440px;
@@ -1385,11 +1396,7 @@ a.btn_test:after {
     -ms-flex-pack: distribute;
     justify-content: space-around;
   }
-  .main .slide img {
-    right: 0vw !important;
-    top: 20px !important;
-    opacity: 1;
-  }
+  .main .slide .slide_wrp { max-width: 100%; }
   .main .slide h1 {
     width: 100%;
   }
@@ -1601,12 +1608,7 @@ a.btn_test:after {
   .main .slide h1 {
     width: 100%;
   }
-  .main .slide .slide-image{
-    position: absolute;
-    z-index: -1;
-    max-width: 100%;
-    opacity: .4;
-  }
+  .main .slide .slide-image { display: none; }
   .main .advantages {
     max-width: 100%;
   }
@@ -1804,11 +1806,7 @@ a.btn_test:after {
     width: 22px;
     background: url("../images/clock.png") no-repeat;
   }
-  .main .slide img {
-    right: -35% !important;
-    top: 20px !important;
-    opacity: 0.65;
-  }
+
   .main .slide h1 {
     width: 100%;
     font-size: 30px;

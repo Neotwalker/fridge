@@ -1,11 +1,8 @@
 $(document).ready(function(){
   $("input.phone").mask("+7(999) 999-9999?9",{placeholder: " "});
   
-  $(document).on('click', '.btn-close_consult', function () {
-    $('#consultModal').arcticmodal('close');
-  });
   $(document).on('click', '.btn-close', function () {
-    $('#masterModal').arcticmodal('close');
+    $(this).closest('.box-modal').arcticmodal('close');
   });
   /*Modal*/
   $(document).on('click', '.btn_consultModal_MA', function () {
@@ -14,17 +11,14 @@ $(document).ready(function(){
   $(document).on('click', '.btn_masterModal_MA', function () {
     $('#masterModal').arcticmodal();
   });
-  $(document).on('click', '.menu_mob', function () {
-    $('.menu_list_mob').show();
-  });
-  $('.menu_mob, .close').click(function() {
-    $('.menu_list_mob').toggle();
-  });
-  $('.menu_list_mob .menu_link').click(function() {
+  $('.menu_mob').click(function() { $('.menu_list_mob').toggle(); });
+  $('.menu_list_mob .close, .menu_list_mob .menu_link').click(function() {
 		$(".menu_list_mob").fadeOut(600);
   });
   let $page = $('html, body');
-  $('a[href*="#"]').click(function(){
+  $('a[href*="#"]').click(function(e){
+    if (this.hash === '#consultModal') { e.preventDefault(); return; }
+    if (!this.hash || !document.getElementById(this.hash.slice(1))) return;
     $page.animate({scrollTop: $($.attr(this, 'href')).offset().top - 90}, 400);
     return false;
   });
@@ -36,7 +30,7 @@ $(document).ready(function(){
     $(".main .slide h1").animated("fadeInLeft", "fadeOutDown");
     $(".main .advantages").animated("fadeInLeft", "fadeOutDown");
     $(".main .btn").animated("fadeInLeft", "fadeOutDown");
-    $(".main .slide .slide-image").animated("fadeInRight", "fadeOutDown");
+    $(".main .slide .slide-image").animated("fadeIn", "fadeOutDown");
     $(".master .center > img").animated("flipInY", "fadeOutDown");
     $(".master .col").animated("fadeInRight", "fadeOutDown");
     $(".col-lg-4, .col-lg-6").animated("fadeInRight", "fadeOutDown");
@@ -71,27 +65,13 @@ $(document).ready(function(){
   }
 
   $('form').submit(function (e) {
-    console.log('submit');
     e.preventDefault();
-    var cityStorage = localStorage.getItem("city");
-    var pagePhone = $(".callibri_phone")["0"].innerText;
-    var serial = $(this).serialize() + "&city=" + cityStorage + "&pagePhone=" + pagePhone;
-    // console.log(cityStorage, serial, pagePhone);
-    $.ajax({
-      url: "/php/contact.php",
-      type: "POST",
-      data: serial
-    }).done(function () {
-      console.log('done');
-    });
     var inModal = $(this).closest(".box-modal").length;
     if (inModal) {
       var modalID = $(this).closest(".box-modal").attr('id');
       $('#' + modalID).arcticmodal('close');
     }
     $('#thanks').arcticmodal();
-    yaCounter49389526.reachGoal('order');
-    reachSubGoal();
     setTimeout(function () {
       $('#thanks').arcticmodal('close');
     }, 5000);
